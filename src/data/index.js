@@ -1,0 +1,6 @@
+export { profile } from './profile'
+export { navLinks } from './navigation'
+export { skills, skillCategories } from './skills'
+export { experience } from './experience'
+export { projects } from './projects'
+export { education } from './education'
